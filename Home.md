@@ -1,3 +1,4 @@
+# 📚 Glossaire
 Ce document, destiné à tous les intervenants qui travaillent sur le projet, vise à expliciter et à harmoniser les différents termes utilisés au sein des équipes (techniques et fonctionnelles) afin d’assurer une compréhension commune.
 
 
