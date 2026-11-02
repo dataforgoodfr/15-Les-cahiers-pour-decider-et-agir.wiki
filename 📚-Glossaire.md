@@ -101,7 +101,7 @@ Dans le contexte du mouvement des Gilets Jaunes et du Grand Débat National (GDN
 
 #### 4.2.2. Cahiers Citoyens (CC) exploitables
 
-Le terme désigne les CC immédiatement exploitables à l’état càd dactylographiés au 30/10/2026 par l’équipe de développement. Ils sont issus des documents bruts qualifiés des sous-folders intitulés “CC” dans [le répertoire (versement BnF)](https://drive.google.com/drive/folders/1cGqDXzM7Z7TvisBY1mwijE2bQrhfeuOE?usp=drive_link)  fourni par Décider et Agir au début de la saison.
+Le terme désigne les CC immédiatement exploitables à l’état par l’équipe de développement au 30/10/2026. Issus des sous-folders intitulés “CC” du Versement BnF fourni par Décider et Agir au début de la saison, ils sont dactylographiés et déjà numérisés par OCR.
 
 #### 4.2.3. Cahiers de Doléances
 
