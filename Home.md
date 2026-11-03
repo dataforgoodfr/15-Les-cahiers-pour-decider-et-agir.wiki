@@ -16,7 +16,7 @@ La liste des thèmes sert de grille de lecture niveau 1 pour l’algo qui va cat
 
 ### 2.2. Sous-thème
 
-Les 53 sous-thèmes sont les déclinaisons des 8 thèmes susmentionnés. 
+Les 53 sous-thèmes sont déclinés des 8 thèmes susmentionnés. 
 
 La liste des sous-thèmes sert de grille de lecture niveau 2 pour l’algo qui va catégoriser une par une les contributions individuelles de notre base en backend. Chaque contribution peut être catégorisée sous 0 à n sous-thème(s). 
 
@@ -30,7 +30,7 @@ Toutes matières numérisées qui permettent d’illustrer un ou plusieurs sous-
 
 Il s’agit d’une page dédiée à un sous-thème qui reprend d’une manière synthétique des informations liées telles que : 
 
-* Description détaillée du sous-thème
+* La description du sous-thème
 * Les chiffres clés / graphiques liés au sous-thème
 * Les contenus éditoriaux illustrant le sous-thème
 * La liste des initiatives / projets existants liés au sous-thème
@@ -52,7 +52,7 @@ Il s’agit d’**un extrait de contribution** qui illustre 1 sous thème et 1 t
 
 ### 3.3. Solution
 
-Il s’agit d’**une idée** qui expose une ébauche de solution, une idée, une mesure précise, une décision donnée et/ou invitation à une action concrète de mise en oeuvre.
+Il s’agit d’**une idée** qui expose une ébauche de solution, une mesure précise, une décision donnée et/ou invitation à une action concrète de mise en oeuvre.
 
 Une solution peut servir de point de repère des initiatives/projets existants et/ou de contribution éditorialisée destinée au vote sur la plateforme.
 
@@ -64,7 +64,7 @@ Au sein d’une même contribution, les solutions et témoignages sont souvent l
 
 Il s’agit d’**une idée** qui,
 
-* pose un diagnostic, partage un vécu (qui n’est pas à la première personne), une situation ou un avis sur un enjeu, on peut aussi l’appeler “constat”;
+* pose un diagnostic, une observation ou un constat, partage un vécu (qui n’est pas à la première personne), une situation ou un avis sur un enjeu;
 
   *ex: Il y a trop d’inégalité, les cabinets médicaux ferment autour de moi.*
 * décrit une situation ou une histoire personnelle vécue par son auteur ou autrice, on peut aussi l’appeler “cri du coeur”.
@@ -90,7 +90,7 @@ C’est un débat public français lancé le 15 janvier 2019 par la présidence 
 
 #### 4.1.2. Vrai Débat
 
-[Une concertation numérique](https://levraidebat.org/) lancée par les Gilets Jaunes en parallèle du GDN, pour s’assurer d’une parole plus libre et indépendante du gouvernement.
+[Une concertation numérique](https://levraidebat.org/) lancée par les Gilets Jaunes en parallèle du Grand Débat National (GDN), pour s’assurer d’une parole plus libre et indépendante du gouvernement.
 
 ### 4.2. Les cahiers
 
@@ -98,11 +98,11 @@ C’est un débat public français lancé le 15 janvier 2019 par la présidence 
 
 Ils constituent l’objet de notre projet durant la saison 15.
 
-Dans le contexte du mouvement des Gilets Jaunes et du Grand Débat National (GDN) en 2018-2019, plusieurs mairies dans toute la France ouvrent des cahiers de doléances, lors de l’opération « Mairie ouverte » coordonnée par l'[Association des Maires Ruraux de France](https://fr.wikipedia.org/wiki/Association_des_maires_ruraux_de_France "Association des maires ruraux de France"). Cette dernière a recensé plus de 200 000 contributions écrites à la main dans plus de 19 000 cahiers répartis dans environ 16 500 mairies. Relevant d’une parole citoyenne libre et non biaisée, ils ont été rebaptisés Cahiers Citoyens afin de se distinguer des cahiers de doléances du GDN.
+Dans le contexte du mouvement des Gilets Jaunes et du Grand Débat National (GDN) en 2018-2019, plusieurs mairies dans toute la France ouvrent des cahiers de doléances, lors de l’opération « Mairie ouverte » coordonnée par l'[Association des Maires Ruraux de France](https://fr.wikipedia.org/wiki/Association_des_maires_ruraux_de_France "Association des maires ruraux de France"). Cette dernière a recensé plus de 200 000 contributions écrites à la main dans plus de 19 000 cahiers répartis dans environ 16 500 mairies. Relevant d’une parole citoyenne libre et non biaisée, ils ont été rebaptisés Cahiers Citoyens (CC) afin de se distinguer des cahiers de doléances du Grand Débat National (GDN).
 
-#### 4.2.2. Cahiers Citoyens (CC) exploitables
+#### 4.2.2. Cahiers Citoyens exploitables
 
-Le terme désigne les CC immédiatement exploitables à l’état par l’équipe de développement au 30/10/2026. Issus des sous-folders intitulés “CC” du Versement BnF fourni par Décider et Agir au début de la saison, ils sont dactylographiés et déjà numérisés par OCR.
+Le terme désigne les Cahiers Citoyens (CC) immédiatement exploitables à l’état par l’équipe de développement du projet au 30/10/2026. Issus des sous-folders intitulés “CC” du Versement BnF fourni par Décider et Agir au début de la saison, ils sont dactylographiés et déjà numérisés par OCR.
 
 #### 4.2.3. Cahiers de Doléances
 
