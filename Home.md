@@ -111,8 +111,10 @@ C’est un registre officiel dans lequel les assemblées de la population ou des
 Dans le contexte de notre projet, ce terme désigne l’ensemble des cahiers de doléances rédigés en 2018-2019 à la suite du mouvement des Gilets Jaunes, qu’ils soient manuscrits, dactylographiés ou numériques, et sans distinction de couverture géographique (nationale ou territoriale). 
 
 ## 5. Annexe 2 : acronymes
-Data for Good : D4G
-Décider et Agir : D&A
+
+**Data for Good** : D4G
+
+**Décider et Agir** : D&A
 
 ## 
 
