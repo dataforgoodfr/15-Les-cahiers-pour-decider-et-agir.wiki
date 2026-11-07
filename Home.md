@@ -80,7 +80,7 @@ Au sein d’une même contribution, les solutions et témoignages sont souvent l
 
  ![](https://s3.fr-par.scw.cloud/outline-uploads/uploads/b9f6369e-ac0e-4bb1-98fe-82ea15ce2d52/ac6e4ca0-1726-4e77-bd65-1dec3832966d/image.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=SCWVM1EXJFEW23SMWEBA%2F20261102%2Ffr-par%2Fs3%2Faws4_request&X-Amz-Date=20261102T100000Z&X-Amz-Expires=604800&X-Amz-Signature=d586f410ba3fa5df3b672f9e73bf5ab40dd0d78921359b72989de552962db74e&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject " =3448x1128")
 
-## 4. Annexe : le contexte politique
+## 4. Annexe 1 : le contexte politique
 
 ### 4.1. Les débats
 
@@ -109,6 +109,10 @@ Le terme désigne les Cahiers Citoyens (CC) immédiatement exploitables à l’�
 C’est un registre officiel dans lequel les assemblées de la population ou des corps sociaux écrivaient leurs vœux, leurs réclamations et leurs plaintes à l'attention du pouvoir. 
 
 Dans le contexte de notre projet, ce terme désigne l’ensemble des cahiers de doléances rédigés en 2018-2019 à la suite du mouvement des Gilets Jaunes, qu’ils soient manuscrits, dactylographiés ou numériques, et sans distinction de couverture géographique (nationale ou territoriale). 
+
+## 5. Annexe 2 : acronymes
+Data for Good : D4G
+Décider et Agir : D&A
 
 ## 
 
