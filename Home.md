@@ -80,37 +80,44 @@ Au sein d’une même contribution, les solutions et témoignages sont souvent l
 
  ![](https://s3.fr-par.scw.cloud/outline-uploads/uploads/b9f6369e-ac0e-4bb1-98fe-82ea15ce2d52/ac6e4ca0-1726-4e77-bd65-1dec3832966d/image.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=SCWVM1EXJFEW23SMWEBA%2F20261102%2Ffr-par%2Fs3%2Faws4_request&X-Amz-Date=20261102T100000Z&X-Amz-Expires=604800&X-Amz-Signature=d586f410ba3fa5df3b672f9e73bf5ab40dd0d78921359b72989de552962db74e&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject " =3448x1128")
 
-## 4. Annexe 1 : le contexte politique
+## 4. Les utilisateurs de la plateforme
 
-### 4.1. Les débats
+Pour le MVP de la plateforme, il existe deux types d'utilisateurs.
 
-#### 4.1.1. Grand Débat National (GDN)
+* citoyen : il s'agit des visiteurs de la plateforme qui consultent et interagissent avec le contenu éditorial. Ils ont un droit de lecture des contenus du site ;
+* administrateur : il s'agit du "responsable éditorial" qui édite et gère le contenu de la plateforme. Il a un droit d'accès, de modification, de publication et de suppression des contenus du site.
+
+## 5. Annexe 1 : le contexte politique
+
+### 5.1. Les débats
+
+#### 5.1.1. Grand Débat National (GDN)
 
 C’est un débat public français lancé le 15 janvier 2019 par la présidence Macron, dans le contexte du mouvement des Gilets Jaunes. Un site web dédié [Grand Débat](https://granddebat.fr/) a été mis en place à cette occasion par l’administration au niveau national, mais son fonctionnement a été critiqué, car il ne proposait qu'un questionnaire fermé et un espace de partage des propositions limitées à quatre thèmes centraux prédéfinis. Il compte deux millions de contributions en ligne presque entièrement numérisées, transcrites et conservées aux Archives nationales dans leur version numérique.
 
-#### 4.1.2. Vrai Débat
+#### 5.1.2. Vrai Débat
 
 [Une concertation numérique](https://levraidebat.org/) lancée par les Gilets Jaunes en parallèle du Grand Débat National (GDN), pour s’assurer d’une parole plus libre et indépendante du gouvernement.
 
-### 4.2. Les cahiers
+### 5.2. Les cahiers
 
-#### 4.2.1. Cahiers Citoyens (CC)
+#### 5.2.1. Cahiers Citoyens (CC)
 
 Ils constituent l’objet de notre projet durant la saison 15.
 
 Dans le contexte du mouvement des Gilets Jaunes et du Grand Débat National (GDN) en 2018-2019, plusieurs mairies dans toute la France ouvrent des cahiers de doléances, lors de l’opération « Mairie ouverte » coordonnée par l'[Association des Maires Ruraux de France](https://fr.wikipedia.org/wiki/Association_des_maires_ruraux_de_France "Association des maires ruraux de France"). Cette dernière a recensé plus de 200 000 contributions écrites à la main dans plus de 19 000 cahiers répartis dans environ 16 500 mairies. Relevant d’une parole citoyenne libre et non biaisée, ils ont été rebaptisés Cahiers Citoyens (CC) afin de se distinguer des cahiers de doléances du Grand Débat National (GDN).
 
-#### 4.2.2. Cahiers Citoyens exploitables
+#### 5.2.2. Cahiers Citoyens exploitables
 
 Le terme désigne les Cahiers Citoyens (CC) immédiatement exploitables à l’état par l’équipe de développement du projet au 30/10/2026. Issus des sous-folders intitulés “CC” du Versement BnF fourni par Décider et Agir au début de la saison, ils sont dactylographiés et déjà numérisés par OCR.
 
-#### 4.2.3. Cahiers de Doléances
+#### 5.2.3. Cahiers de Doléances
 
 C’est un registre officiel dans lequel les assemblées de la population ou des corps sociaux écrivaient leurs vœux, leurs réclamations et leurs plaintes à l'attention du pouvoir. 
 
 Dans le contexte de notre projet, ce terme désigne l’ensemble des cahiers de doléances rédigés en 2018-2019 à la suite du mouvement des Gilets Jaunes, qu’ils soient manuscrits, dactylographiés ou numériques, et sans distinction de couverture géographique (nationale ou territoriale). 
 
-## 5. Annexe 2 : acronymes
+## 6. Annexe 2 : acronymes
 
 **Data for Good** : D4G
 
